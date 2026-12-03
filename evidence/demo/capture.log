@@ -1,0 +1,65 @@
+[inspector-v3 --count 2]
+MsgNak received - resending
+Remote target is little-endian
+Disabled 'set detach-on-fork' for remote targets
+Remote: /bin/sh
+[New pid 3534850 tid 1]
+[Detaching after fork from child pid 3534871]
+QNX [hostname redacted] 8.0.0 2023/11/27-14:41:20EST x86pc x86_64
+
+[Detaching after fork from child pid 3543063]
+{"type":"sample","timestamp":"2026-12-03T15:44:47Z","sample":1,"source":"live","cpu_pct":0.1942293923,"data_free_pct":95.17069109,"cpu_errno":0,"data_errno":0,"state":"OK","reason":"within_limits"}
+
+{"type":"sample","timestamp":"2026-12-03T15:44:48Z","sample":2,"source":"live","cpu_pct":0.3639136363,"data_free_pct":95.17069109,"cpu_errno":0,"data_errno":0,"state":"OK","reason":"within_limits"}
+
+APP_EXIT=0
+
+[Detaching after fork from child pid 3551255]
+[Detaching after fork from child pid 3559447]
+CLEANED
+
+[Detaching after fork from child pid 3567639]
+[Detaching after fork from child pid 3575831]
+[Inferior 1 (pid 3534850) exited with code 01]
+No inferior.
+[inspector-v3-fixtures --count 6 --interval-ms 5000 --cpu-warning 98 --cpu-critical 99]
+MsgNak received - resending
+Remote target is little-endian
+Disabled 'set detach-on-fork' for remote targets
+Remote: /bin/sh
+[New pid 3600386 tid 1]
+[Detaching after fork from child pid 3600407]
+QNX [hostname redacted] 8.0.0 2023/11/27-14:41:20EST x86pc x86_64
+
+[Detaching after fork from child pid 3608599]
+{"type":"sample","timestamp":"2026-12-03T15:45:02Z","sample":1,"source":"fixture","cpu_pct":10,"data_free_pct":50,"cpu_errno":0,"data_errno":0,"state":"OK","reason":"within_limits"}
+
+{"type":"sample","timestamp":"2026-12-03T15:45:07Z","sample":2,"source":"fixture","cpu_pct":80,"data_free_pct":50,"cpu_errno":0,"data_errno":0,"state":"OK","reason":"within_limits"}
+
+{"type":"sample","timestamp":"2026-12-03T15:45:12Z","sample":3,"source":"fixture","cpu_pct":95,"data_free_pct":15,"cpu_errno":0,"data_errno":0,"state":"OK","reason":"within_limits"}
+
+{"type":"sample","timestamp":"2026-12-03T15:45:17Z","sample":4,"source":"fixture","cpu_pct":10,"data_free_pct":15,"cpu_errno":0,"data_errno":0,"state":"OK","reason":"within_limits"}
+
+{"type":"sample","timestamp":"2026-12-03T15:45:23Z","sample":5,"source":"fixture","cpu_pct":10,"data_free_pct":4.99,"cpu_errno":0,"data_errno":0,"state":"CRITICAL","reason":"data_threshold"}
+
+{"type":"alert","timestamp":"2026-12-03T15:45:23Z","sample":5,"source":"fixture","event_id":"4ef5629ab6663fb37d23a91065534666-5","previous":"OK","state":"CRITICAL","reason":"data_threshold","cpu_pct":10,"data_free_pct":4.99,"cpu_errno":0,"data_errno":0}
+
+{"type":"sample","timestamp":"2026-12-03T15:45:28Z","sample":6,"source":"fixture","cpu_pct":10,"data_free_pct":15,"cpu_errno":0,"data_errno":0,"state":"OK","reason":"within_limits"}
+
+{"type":"alert","timestamp":"2026-12-03T15:45:28Z","sample":6,"source":"fixture","event_id":"4ef5629ab6663fb37d23a91065534666-6","previous":"CRITICAL","state":"OK","reason":"within_limits","cpu_pct":10,"data_free_pct":15,"cpu_errno":0,"data_errno":0}
+
+APP_EXIT=0
+
+EVIDENCE={"type":"alert","timestamp":"2026-12-03T15:45:23Z","sample":5,"source":"fixture","event_id":"4ef5629ab6663fb37d23a91065534666-5","previous":"OK","state":"CRITICAL","reason":"data_threshold","cpu_pct":10,"data_free_pct":4.99,"cpu_errno":0,"data_errno":0}
+
+EVIDENCE={"type":"alert","timestamp":"2026-12-03T15:45:28Z","sample":6,"source":"fixture","event_id":"4ef5629ab6663fb37d23a91065534666-6","previous":"CRITICAL","state":"OK","reason":"within_limits","cpu_pct":10,"data_free_pct":15,"cpu_errno":0,"data_errno":0}
+
+[Detaching after fork from child pid 3616791]
+[Detaching after fork from child pid 3624983]
+CLEANED
+
+[Detaching after fork from child pid 3633175]
+[Detaching after fork from child pid 3641367]
+[Inferior 1 (pid 3600386) exited with code 01]
+No inferior.
+PASS | elapsed 75 s
