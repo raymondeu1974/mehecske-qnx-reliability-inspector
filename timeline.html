@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Méhecske · Incident timeline</title>
+<style>
+:root{color-scheme:dark;--base:#10141b;--panel:#19222d;--ink:#eef3f8;--muted:#a9bcce;--line:#45566a;--accent:#f5ca75}
+*{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}
+main{width:min(54rem,100%);margin:auto;padding:3rem clamp(1rem,5vw,3rem)}
+header{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1.6rem}
+.brand{color:var(--accent);font-weight:650}h1{font-size:clamp(2rem,6vw,4rem);line-height:1.05;margin:.4rem 0 1rem}
+header p,.meta,dt,footer{color:var(--muted)}ol{list-style:none;padding:0 0 0 1.25rem;border-left:2px solid var(--line);margin-left:.5rem}
+li{--status:#76ddb3;position:relative;margin:0 0 1rem}li.CRITICAL{--status:#ff9292}li.WARNING{--status:#f5ca75}
+li::before{content:'';position:absolute;left:-1.67rem;top:1.35rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--status)}
+article{background:var(--panel);border:1px solid var(--line);border-radius:.7rem;padding:1rem 1.2rem}
+.meta,dl{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem}.meta,code,time{font-family:ui-monospace,monospace;font-size:.86rem}
+h2{color:var(--status);margin:.5rem 0 0;font-size:1.4rem}.reason{margin:.25rem 0}dl{margin:.75rem 0}dd{margin:0;font-weight:650}
+details{border-top:1px solid var(--line);padding-top:.6rem}summary{cursor:pointer}code{overflow-wrap:anywhere}
+</style>
+</head>
+<body><main>
+<header><div class="brand">Méhecske / QNX Reliability Inspector</div><h1>Incident timeline</h1>
+<p>11 persisted transitions from <code>vm-evidence.jsonl</code>. Times are UTC. Each event marks entry to or exit from CRITICAL. Ties are ordered by sample number, then input order.</p></header>
+<ol aria-label="Persisted critical transitions">
+<li class="CRITICAL">
+  <article>
+    <div class="meta"><time datetime="2026-12-03T15:32:28Z">2026-12-03T15:32:28Z</time><span>Live measurement · sample 3</span></div>
+    <h2>OK → CRITICAL</h2>
+    <p class="reason">cpu_threshold</p>
+    <dl><div><dt>CPU</dt><dd>50.11%</dd></div><div><dt>/data free</dt><dd>95.16%</dd></div></dl>
+    <details><summary>Record details</summary><p>Event ID <code>3d2df1d79de46578720c417f1031c984-3</code></p><p>CPU errno 0 · storage errno 0</p></details>
+  </article>
+</li>
+<li class="WARNING">
+  <article>
+    <div class="meta"><time datetime="2026-12-03T15:32:30Z">2026-12-03T15:32:30Z</time><span>Live measurement · sample 5</span></div>
+    <h2>CRITICAL → WARNING</h2>
+    <p class="reason">cpu_threshold</p>
+    <dl><div><dt>CPU</dt><dd>11.76%</dd></div><div><dt>/data free</dt><dd>95.18%</dd></div></dl>
+    <details><summary>Record details</summary><p>Event ID <code>3d2df1d79de46578720c417f1031c984-5</code></p><p>CPU errno 0 · storage errno 0</p></details>
+  </article>
+</li>
+<li class="CRITICAL">
+  <article>
+    <div class="meta"><time datetime="2026-12-03T15:32:34Z">2026-12-03T15:32:34Z</time><span>Fixture simulation · sample 3</span></div>
+    <h2>WARNING → CRITICAL</h2>
+    <p class="reason">cpu_threshold</p>
+    <dl><div><dt>CPU</dt><dd>95.00%</dd></div><div><dt>/data free</dt><dd>15.00%</dd></div></dl>
+    <details><summary>Record details</summary><p>Event ID <code>cbf01a49a9c2b1f3f91f07224bfcfa87-3</code></p><p>CPU errno 0 · storage errno 0</p></details>
+  </article>
+</li>
+<li class="OK">
+  <article>
+    <div class="meta"><time datetime="2026-12-03T15:32:34Z">2026-12-03T15:32:34Z</time><span>Fixture simulation · sample 4</span></div>
+    <h2>CRITICAL → OK</h2>
+    <p class="reason">within_limits</p>
+    <dl><div><dt>CPU</dt><dd>10.00%</dd></div><div><dt>/data free</dt><dd>15.00%</dd></div></dl>
+    <details><summary>Record details</summary><p>Event ID <code>cbf01a49a9c2b1f3f91f07224bfcfa87-4</code></p><p>CPU errno 0 · storage errno 0</p></details>
+  </article>
+</li>
+<li class="CRITICAL">
+  <article>
+    <div class="meta"><time datetime="2026-12-03T15:32:34Z">2026-12-03T15:32:34Z</time><span>Fixture simulation · sample 5</span></div>
+    <h2>OK → CRITICAL</h2>
+    <p class="reason">data_threshold</p>
+    <dl><div><dt>CPU</dt><dd>10.00%</dd></div><div><dt>/data free</dt><dd>4.99%</dd></div></dl>
+    <details><summary>Record details</summary><p>Event ID <code>cbf01a49a9c2b1f3f91f07224bfcfa87-5</code></p><p>CPU errno 0 · storage errno 0</p></details>
+  </article>
+</li>
+<li class="OK">
+  <article>
+    <div class="meta"><time datetime="2026-12-03T15:32:34Z">2026-12-03T15:32:34Z</time><span>Fixture simulation · sample 6</span></div>
+    <h2>CRITICAL → OK</h2>
+    <p class="reason">within_limits</p>
+    <dl><div><dt>CPU</dt><dd>10.00%</dd></div><div><dt>/data free</dt><dd>15.00%</dd></div></dl>
+    <details><summary>Record details</summary><p>Event ID <code>cbf01a49a9c2b1f3f91f07224bfcfa87-6</code></p><p>CPU errno 0 · storage errno 0</p></details>
+  </article>
+</li>
+<li class="CRITICAL">
+  <article>
+    <div class="meta"><time datetime="2026-12-03T15:32:34Z">2026-12-03T15:32:34Z</time><span>Fixture simulation · sample 8</span></div>
+    <h2>OK → CRITICAL</h2>
+    <p class="reason">cpu_and_data_unavailable</p>
+    <dl><div><dt>CPU</dt><dd>Unavailable</dd></div><div><dt>/data free</dt><dd>Unavailable</dd></div></dl>
+    <details><summary>Record details</summary><p>Event ID <code>cbf01a49a9c2b1f3f91f07224bfcfa87-8</code></p><p>CPU errno 5 · storage errno 2</p></details>
+  </article>
+</li>
+<li class="OK">
+  <article>
+    <div class="meta"><time datetime="2026-12-03T15:32:34Z">2026-12-03T15:32:34Z</time><span>Fixture simulation · sample 10</span></div>
+    <h2>CRITICAL → OK</h2>
+    <p class="reason">within_limits</p>
+    <dl><div><dt>CPU</dt><dd>10.00%</dd></div><div><dt>/data free</dt><dd>15.00%</dd></div></dl>
+    <details><summary>Record details</summary><p>Event ID <code>cbf01a49a9c2b1f3f91f07224bfcfa87-10</code></p><p>CPU errno 0 · storage errno 0</p></details>
+  </article>
+</li>
+<li class="CRITICAL">
+  <article>
+    <div class="meta"><time datetime="2026-12-03T15:32:35Z">2026-12-03T15:32:35Z</time><span>Fixture simulation · sample 8</span></div>
+    <h2>OK → CRITICAL</h2>
+    <p class="reason">cpu_and_data_unavailable</p>
+    <dl><div><dt>CPU</dt><dd>Unavailable</dd></div><div><dt>/data free</dt><dd>Unavailable</dd></div></dl>
+    <details><summary>Record details</summary><p>Event ID <code>66200b6665a4964be716544b43d2c887-8</code></p><p>CPU errno 5 · storage errno 2</p></details>
+  </article>
+</li>
+<li class="OK">
+  <article>
+    <div class="meta"><time datetime="2026-12-03T15:32:35Z">2026-12-03T15:32:35Z</time><span>Fixture simulation · sample 10</span></div>
+    <h2>CRITICAL → OK</h2>
+    <p class="reason">within_limits</p>
+    <dl><div><dt>CPU</dt><dd>10.00%</dd></div><div><dt>/data free</dt><dd>15.00%</dd></div></dl>
+    <details><summary>Record details</summary><p>Event ID <code>66200b6665a4964be716544b43d2c887-10</code></p><p>CPU errno 0 · storage errno 0</p></details>
+  </article>
+</li>
+<li class="CRITICAL">
+  <article>
+    <div class="meta"><time datetime="2026-12-03T15:32:37Z">2026-12-03T15:32:37Z</time><span>Fixture simulation · sample 3</span></div>
+    <h2>WARNING → CRITICAL</h2>
+    <p class="reason">cpu_threshold</p>
+    <dl><div><dt>CPU</dt><dd>95.00%</dd></div><div><dt>/data free</dt><dd>15.00%</dd></div></dl>
+    <details><summary>Record details</summary><p>Event ID <code>d1dc19159c27f46a4ee78a935172c598-3</code></p><p>CPU errno 0 · storage errno 0</p></details>
+  </article>
+</li>
+</ol>
+<footer>JSONL SHA-256 <code>b143c8fbb83d16fd6b4cfe0b332f59af946e0082644e4e7d76399b12796f98d8</code></footer>
+</main></body></html>
